@@ -2,7 +2,7 @@
 
 A storefront for small vendors who sell on WhatsApp and Instagram. Built to learn React.
 
-![Chop Shop](./screenshots/chop-shop.png)
+![Chop Shop](./public/Images/chop-shop.png)
 
 ## Status
 
