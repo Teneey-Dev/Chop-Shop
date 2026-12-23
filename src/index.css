@@ -1,0 +1,115 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+} 
+
+body {
+  font-family: "Ubuntu", sans-serif;
+    width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  /* margin: 30px; */
+  /* padding: 20px; */
+}
+
+header {
+    align-items: center;
+   background:#FDFBF7;
+   display: flex;
+   justify-content: space-between;
+   width: 100%;
+  padding: 1rem 2rem;
+}
+
+header h2{
+    font-size: 20px;
+    color: #E05A2B;
+}
+
+button {
+    background: #E05A2B;
+    padding: 10px;
+    width: 80px;
+    border-radius: 20px;
+    border: none ;
+    color: white;
+}
+
+
+.states{
+    margin: 20px;
+    display: flex;
+    gap:15px;
+    padding-top: 7px;
+    font-size: 10px;
+    max-width:300px;
+    height: 30px;
+    background:#FDFBF7;
+    border-radius: 20px;
+}
+
+.about{
+    /* padding: 30px; */
+}
+
+
+.product-diff{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.product-grid{
+   display: flex;
+   gap: 15px;
+   flex-wrap: wrap; 
+   justify-content: space-between;
+   padding: 20px;
+}
+
+.product-images {
+width: 350px;
+height:300px;
+margin-top: 15px;
+object-fit: cover;
+padding: 15px;
+}
+
+.product-container{
+    width: 350px;
+ background-color: #FDFBF7;
+border-radius: 20px;
+ text-align: center;
+}
+
+
+/* .add-order{
+    width: 50px;
+   margin-right: 20px;
+} */
+
+
+.footer-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background:#FDFBF7;
+    margin: 20px;
+}
+
+.footer-top{
+    display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-copyright{
+    text-align: center;
+}
+
+
+@media (max-width:570px) {
+    
+}
